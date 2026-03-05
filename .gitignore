@@ -1,0 +1,21 @@
+# Build
+bin/
+obj/
+**/bin/
+**/obj/
+
+# VS
+.vs/
+*.user
+*.suo
+
+# Publish
+publish/
+**/publish/
+
+# Logs
+*.log
+
+# OS
+Thumbs.db
+.DS_Store
