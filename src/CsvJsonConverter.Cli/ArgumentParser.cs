@@ -12,7 +12,7 @@ public static class ArgumentParser
     public static ParseResult Parse(string[] args)
     {
         if (args.Length == 0)
-            return new ParseResult(null, ShowHelp: true, ShowVersion: false);
+            throw new ArgumentException("No arguments provided.");
 
         string? input = null;
         string? output = null;
